@@ -152,6 +152,16 @@ python alexa_app.py
 
 ---
 
-## 💡 Author
+## 🪪 Author
 
-Made with ❤️ by **_ShakalBhau0001_**
+> **Creator: Shakal Bhau**
+
+> **GitHub: [ShakalBhau0001](https://github.com/ShakalBhau0001)**
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
+---
