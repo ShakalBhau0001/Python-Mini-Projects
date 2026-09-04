@@ -6,6 +6,16 @@ tkinter library and yt-dlp. It allows users to easily download audio
 
 ---
 
+## 📦 Extended Version
+
+- **Terminal workflows and command-line automation**
+  - 👉 **🔗 CLI Repository: [youtube-downloader-cli](https://github.com/ShakalBhau0001/youtube-downloader-cli)**
+
+- **Beginner-friendly graphical interface instead of terminal commands**
+  - 👉 **🔗 GUI Repository: [youtube-downloader-gui](https://github.com/ShakalBhau0001/youtube-downloader-gui)**
+
+---
+
 ## ✨ Features
 
 - Download audio (MP3) from YouTube
