@@ -4,7 +4,18 @@ A lightweight and user-friendly **YouTube Video Downloader** built using Python�
 
 ---
 
+## 📦 Extended Version
+
+- **Terminal workflows and command-line automation**
+  - 👉 **🔗 CLI Repository: [youtube-downloader-cli](https://github.com/ShakalBhau0001/youtube-downloader-cli)**
+
+- **Beginner-friendly graphical interface instead of terminal commands**
+  - 👉 **🔗 GUI Repository: [youtube-downloader-gui](https://github.com/ShakalBhau0001/youtube-downloader-gui)**
+
+---
+
 ## ✨ Features
+
 - 📥 Download YouTube videos in **best available quality**
 - 🎛 Simple & clean GUI interface
 - ⚡ Fast & reliable downloads using yt-dlp
@@ -108,12 +119,14 @@ python video_downloader.py
 ---
 
 ## ⚠️ Disclaimer
+
 This project is for **educational purposes only**.  
 Download videos only if you have rights or permission.
 
 ---
 
-## ❤️ Developed By
+## ❤️ Developed By ShakalBhau0001
+
 Made with ❤️ using **Python**, **Tkinter**, and **yt-dlp**
 
 ---
